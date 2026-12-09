@@ -1,3 +1,5 @@
+// Entry: boost-x-daily-20261208-2000 — Dec 8, 2026. Four quote posts from @MoSs51117, listed in POSTS.json.
+// Each post quotes a different @makefunai pool post and carries the play code makefun-ferret-buoy-hammer.
 // A working entry for a make.fun boost-posts bounty (Node 22, standard library only): it copies POSTS.json from the
 // repository root to /output/POSTS.json and exits 0, which is all the program has to do. The entry is the posts
 // themselves: posts of your own on X, all from one account, each quoting or replying directly to a different one of
